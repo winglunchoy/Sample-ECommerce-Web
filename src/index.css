@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --amazon-orange: #FF9900;
+  --amazon-dark: #131921;
+  --amazon-nav: #232F3E;
+  --amazon-nav-hover: #37475A;
+  --amazon-blue: #007185;
+  --amazon-blue-hover: #C7F0F8;
+  --amazon-light-bg: #EAEDED;
+  --amazon-border: #DDD;
+  --amazon-text: #0F1111;
+  --amazon-text-muted: #565959;
+  --amazon-red: #B12704;
+  --amazon-green: #007600;
+  --star-color: #FF9900;
+  --shadow: 0 2px 8px rgba(0,0,0,0.12);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+body {
+  font-family: 'Inter', 'Amazon Ember', Arial, sans-serif;
+  font-size: 14px;
+  background-color: var(--amazon-light-bg);
+  color: var(--amazon-text);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: var(--amazon-blue);
+  cursor: pointer;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: var(--amazon-red);
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #aaa; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #888; }
